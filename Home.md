@@ -1,3 +1,1 @@
-Welcome to the AtilaCalculatorSoftware wiki!
-
-**_Work In Progress_**
+- Building instructions and dependencies installation [here](https://github.com/Xisabla/AtilaCalculatorSoftware/wiki/Building)
